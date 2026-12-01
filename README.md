@@ -228,3 +228,5 @@ that. The full steps are in [`docs/deploy.md`](docs/deploy.md).
 - No secrets in the repo, ever. Use `.env` (git-ignored) locally and GitHub secrets in CI.
 - Done means what [`docs/scrum/definition-of-done.md`](docs/scrum/definition-of-done.md) says.
 - Log AI-assisted work in [`AI_USAGE.md`](AI_USAGE.md).
+
+_CI smoke test: this line only exists to trigger the pipeline._
